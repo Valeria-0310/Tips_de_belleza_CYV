@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🌸 Bloom Beauty</title>
+  <style>
+    /* ── RESET & BASE ── */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #fff0f5;
+      color: #4a1942;
+    }
+
+    /* ── HEADER ── */
+    header {
+      background: linear-gradient(135deg, #f9a8d4, #f472b6);
+      text-align: center;
+      padding: 48px 24px 36px;
+      box-shadow: 0 4px 16px rgba(244, 114, 182, 0.25);
+    }
+
+    header h1 {
+      font-size: 2.6rem;
+      color: #fff;
+      margin-bottom: 10px;
+      text-shadow: 0 2px 8px rgba(0,0,0,0.12);
+      letter-spacing: 1px;
+    }
+
+    header p {
+      font-size: 1.05rem;
+      color: rgba(255, 255, 255, 0.92);
+      margin-bottom: 28px;
+      font-weight: 300;
+    }
+
+    /* ── NAV ── */
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #9d174d;
+      background-color: #fff;
+      padding: 9px 22px;
+      border-radius: 50px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      border: 2px solid rgba(255,255,255,0.7);
+      transition: all 0.25s ease;
+      box-shadow: 0 2px 8px rgba(244, 114, 182, 0.2);
+    }
+
+    nav a:hover {
+      background-color: #9d174d;
+      color: #fff;
+      border-color: #9d174d;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 18px rgba(157, 23, 77, 0.3);
+    }
+
+    /* ── MAIN ── */
+    main {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 48px 24px 60px;
+    }
+
+    /* ── SECTION TITLES ── */
+    section {
+      margin-bottom: 64px;
+    }
+
+    section h2 {
+      font-size: 1.75rem;
+      color: #9d174d;
+      text-align: center;
+      margin-bottom: 10px;
+    }
+
+    .section-subtitle {
+      text-align: center;
+      color: #be185d;
+      font-size: 0.95rem;
+      margin-bottom: 36px;
+      font-weight: 300;
+    }
+
+    /* ── DIVIDER ── */
+    .divider {
+      border: none;
+      height: 2px;
+      background: linear-gradient(to right, transparent, #f9a8d4, transparent);
+      margin: 0 auto 64px;
+      max-width: 300px;
+    }
+
+    /* ── TIP CARDS ── */
+    .tips-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+    }
+
+    .tip-card {
+      background: #ffffff;
+      border-radius: 18px;
+      padding: 28px 24px;
+      border: 1.5px solid #fce7f3;
+      box-shadow: 0 4px 18px rgba(244, 114, 182, 0.1);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .tip-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, #f9a8d4, #f472b6, #ec4899);
+      border-radius: 18px 18px 0 0;
+    }
+
+    .tip-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 14px 36px rgba(244, 114, 182, 0.2);
+    }
+
+    .tip-icon {
+      font-size: 2rem;
+      display: block;
+      margin-bottom: 14px;
+    }
+
+    .tip-card h3 {
+      font-size: 1.05rem;
+      color: #9d174d;
+      margin-bottom: 10px;
+      font-weight: 700;
+    }
+
+    .tip-card p {
+      font-size: 0.88rem;
+      color: #6b2147;
+      line-height: 1.75;
+    }
+
+    /* ── EVENTOS SECTION ── */
+    #eventos {
+      background: linear-gradient(135deg, #fff0f7, #fce7f3);
+      border-radius: 24px;
+      padding: 40px 36px;
+      border: 1.5px solid #fbcfe8;
+      box-shadow: 0 6px 28px rgba(244, 114, 182, 0.12);
+      margin-bottom: 64px;
+    }
+
+    #eventos h2 {
+      font-size: 1.75rem;
+      color: #9d174d;
+      text-align: center;
+      margin-bottom: 10px;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      background: linear-gradient(135deg, #f472b6, #ec4899);
+      text-align: center;
+      padding: 36px 24px;
+      color: white;
+    }
+
+    footer p {
+      font-size: 0.88rem;
+      margin-bottom: 8px;
+      opacity: 0.92;
+    }
+
+    footer p:last-child {
+      font-size: 0.82rem;
+      opacity: 0.72;
+      font-style: italic;
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 600px) {
+      header h1 { font-size: 2rem; }
+      main { padding: 32px 16px 48px; }
+      #eventos { padding: 28px 20px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ── HEADER ── -->
+<header>
+  <h1>🌸 Bloom Beauty</h1>
+  <p>Tu guía de belleza para empezar con el pie derecho</p>
+  <nav>
+    <a href="#tips-maquillaje">Tips de Maquillaje</a>
+    <a href="#principiantes">Para Principiantes</a>
+    <!-- Issue 2: Enlace a nueva sección agregado al menú -->
+    <a href="#eventos">Maquillaje para Eventos</a>
+  </nav>
+</header>
+
+<!-- ── MAIN ── -->
+<main>
+
+  <!-- SECCIÓN 1: TIPS BÁSICOS -->
+  <section id="tips-maquillaje">
+    <h2>Tips básicos de maquillaje</h2>
+    <p class="section-subtitle">Pequeños trucos que hacen una gran diferencia ✨</p>
+
+    <div class="tips-grid">
+
+      <div class="tip-card">
+        <span class="tip-icon">🧴</span>
+        <h3>Prepara tu piel primero</h3>
+        <p>Aplica siempre hidratante y primer antes del maquillaje. Esto ayuda a que dure más tiempo y se vea más natural.</p>
+      </div>
+
+      <div class="tip-card">
+        <span class="tip-icon">🖌️</span>
+        <h3>Difumina bien las orillas</h3>
+        <p>El truco para un maquillaje profesional está en difuminar bien los bordes. Usa movimientos circulares con una esponja húmeda.</p>
+      </div>
+
+      <div class="tip-card">
+        <span class="tip-icon">💡</span>
+        <h3>Ilumina las zonas clave</h3>
+        <p>Un toque de iluminador en el arco de la ceja, la nariz y el cupido de labios da un glow instantáneo y juvenil.</p>
+      </div>
+
+      <div class="tip-card">
+        <span class="tip-icon">🌙</span>
+        <h3>Desmaquíllate siempre</h3>
+        <p>Nunca te vayas a dormir con maquillaje. Usar agua micelar antes de lavarte la cara marca una gran diferencia en tu piel.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <hr class="divider" />
+
+  <!-- SECCIÓN 2: PRINCIPIANTES -->
+  <section id="principiantes">
+    <h2>Maquillaje para principiantes</h2>
+    <p class="section-subtitle">Empieza con lo básico y construye tu kit poco a poco 💗</p>
+
+    <div class="tips-grid">
+
+      <div class="tip-card">
+        <span class="tip-icon">🎨</span>
+        <h3>Empieza con 3 productos</h3>
+        <p>No necesitas todo de golpe. Con un corrector, un blush y un lip gloss ya tienes un look fresco y bonito para el día a día.</p>
+      </div>
+
+      <div class="tip-card">
+        <span class="tip-icon">👁️</span>
+        <h3>Delineado fácil: lápiz café</h3>
+        <p>El delineador negro puede intimidar al inicio. Comienza con lápiz café en la línea de las pestañas para un efecto natural y sencillo.</p>
+      </div>
+
+      <div class="tip-card">
+        <span class="tip-icon">🫧</span>
+        <h3>BB cream en lugar de base</h3>
+        <p>La BB cream es más fácil de aplicar y da un acabado natural. Perfecta para aprender a distribuir el producto en el rostro.</p>
+      </div>
+
+      <div class="tip-card">
+        <span class="tip-icon">💄</span>
+        <h3>Elige tonos nude al inicio</h3>
+        <p>Los colores neutros y rosados suaves son muy fáciles de combinar. No necesitas preocuparte por si "pegan" con tu outfit.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <hr class="divider" />
+
+  <!-- SECCIÓN 3 (NUEVA): MAQUILLAJE PARA EVENTOS — Issue 1 Sprint 2 -->
+  <section id="eventos">
+    <h2>🎀 Maquillaje para eventos</h2>
+    <p class="section-subtitle">Luce increíble en cada ocasión especial ✨</p>
+
+    <div class="tips-grid">
+
+      <div class="tip-card">
+        <span class="tip-icon">💃</span>
+        <h3>Ojo ahumado para la noche</h3>
+        <p>Para fiestas y eventos nocturnos, prueba un ojo ahumado en tonos café, gris o marrón. Difumina bien y usa un labial nude para equilibrar el look.</p>
+      </div>
+
+      <div class="tip-card">
+        <span class="tip-icon">✨</span>
+        <h3>Iluminador para las fotos</h3>
+        <p>En eventos con muchas fotografías, aplica iluminador en los puntos altos del rostro: nariz, frente y arco de Cupido. Te dará un glow espectacular en cámara.</p>
+      </div>
+
+      <div class="tip-card">
+        <span class="tip-icon">💄</span>
+        <h3>Labial rojo: clásico infalible</h3>
+        <p>Para bodas, graduaciones o cenas especiales, un labial rojo bien aplicado transforma cualquier look sencillo en uno de impacto. Delinea primero para mayor precisión.</p>
+      </div>
+
+      <div class="tip-card">
+        <span class="tip-icon">👜</span>
+        <h3>Lleva tu kit de retoque</h3>
+        <p>En eventos largos, guarda en tu bolsa: polvo compacto, tu labial y blotting papers. Así mantienes el maquillaje fresco durante toda la celebración.</p>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <p>Hecho con 💗 por Bloom Beauty </p>
+  <p>La belleza empieza cuando decides ser tú misma 🌸</p>
+</footer>
+
+</body>
+</html>
